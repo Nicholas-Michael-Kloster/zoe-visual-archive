@@ -1,5 +1,7 @@
 # Zoe Visual Archive
 
+![](https://komarev.com/ghpvc/?username=Ablation-Tool&color=grey)
+
 A systematic, fully browsable archive of Zoe’s visual research, generated artwork, mechanism diagrams, interface scenes, identity assets, animations, and source-reference imagery.
 
 ## Browse the archive
