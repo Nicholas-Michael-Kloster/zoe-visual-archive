@@ -1,3 +1,5 @@
+> **Consolidated Repository Notice:** `zoe-visual-archive` is now maintained inside [**Zoe**](https://github.com/Nicholas-Michael-Kloster/Zoe/tree/main/research/visual-archive).
+
 # Zoe Visual Archive
 
 ![](https://komarev.com/ghpvc/?username=Ablation-Tool&color=grey)
